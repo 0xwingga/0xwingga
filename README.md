@@ -64,12 +64,6 @@ Di proyek tim saya biasa memegang **backend, database, dan UI/UX**.
 
 
 
-## Statistik GitHub
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=0xwingga&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xwingga&layout=compact&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
 
 ---
 
