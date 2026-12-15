@@ -64,11 +64,6 @@ Di proyek tim saya biasa memegang **backend, database, dan UI/UX**.
 
 > Tautan repo menyusul. Ganti nama proyek di atas dengan tautan, misalnya `[SecureVault](https://github.com/0xwingga/securevault)`, setelah repo-nya diunggah.
 
-## Pengalaman singkat
-
-- **Intern Admin Operasional**, Carcoff Sampit (September 2025): laporan transaksi dan keuangan, kontrol stok, dan pemantauan kinerja harian
-- **Staff Perlengkapan dan Konsumsi**, Thanks Party Informatika 24 (2025)
-- **Sekretaris MPK**, SMAN 1 Sampit (2023)
 
 ## Statistik GitHub
 
