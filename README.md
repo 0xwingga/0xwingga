@@ -62,7 +62,6 @@ Di proyek tim saya biasa memegang **backend, database, dan UI/UX**.
 | **Pengelompokan Pola Gerak dan Aktivitas Manusia** | Agglomerative Hierarchical Clustering pada data sinyal smartphone | Python |
 | **Sistem Pengawasan Obat dan Makanan** | Aplikasi web pengawasan; peran saya backend dan database | PHP, SQL |
 
-> Tautan repo menyusul. Ganti nama proyek di atas dengan tautan, misalnya `[SecureVault](https://github.com/0xwingga/securevault)`, setelah repo-nya diunggah.
 
 
 ## Statistik GitHub
